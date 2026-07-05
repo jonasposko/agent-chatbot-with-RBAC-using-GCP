@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Env / secrets — never commit these
+.env
+*.key
+service-account*.json
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# personal build notes — keep out of the public repo
+RUNBOOK.md
